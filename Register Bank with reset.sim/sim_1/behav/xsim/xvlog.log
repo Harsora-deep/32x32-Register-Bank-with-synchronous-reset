@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/xilinx/verilog by indernilsen gupta practise/Register Bank with reset/Register Bank with reset.srcs/sources_1/new/regbank.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module regbank
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/xilinx/verilog by indernilsen gupta practise/Register Bank with reset/Register Bank with reset.srcs/sim_1/new/testbench.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testbench
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/xilinx/verilog by indernilsen gupta practise/Register Bank with reset/Register Bank with reset.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
